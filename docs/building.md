@@ -7,7 +7,7 @@ EverFront is plain C for the GBA (a multiboot-style image that runs from EWRAM),
 - `gcc-arm-none-eabi` (any recent version; the builds are made with the Debian/Ubuntu package)
 - Python 3 with Pillow (`pip install pillow`)
 - krikzz's [gba-pro-pub](https://github.com/krikzz/gba-pro-pub): the build copies the boot logo from its `edio/edio_mb.gba`, so this repo doesn't carry it
-- [slotPlus](https://github.com/nelynes/slotPlus): the Slot theme is built from its `assets` folder
+- [slotPlus](https://github.com/nelynes/slotPlus): the Slot theme is built from its `assets` folder. Clone it whole (not `--depth 1`): the build takes the Slot theme's wallpaper from slotPlus commit `662330a0`, the one EverFront's releases use, so a newer slotPlus still builds the same theme
 
 ## Build
 
@@ -18,7 +18,7 @@ sh build.sh         # everfront.gba, build/slot.thm, shelf.thm, pixel.thm
 sh build_mini.sh    # everfront-mini.gba (EverDrive GBA X5 Mini)
 ```
 
-`LOGO_FROM` and `SLOT_ASSETS` override where those two are found. `LABELS=<folder of GBA scans>` also builds `build/labels.bin` and `build/labels-80x41.bin`.
+`LOGO_FROM` and `SLOT_ASSETS` override where those two are found, and `SLOT_WALLPAPER` names another wallpaper for the Slot theme. `LABELS=<folder of GBA scans>` also builds `build/labels.bin` and `build/labels-80x41.bin`.
 
 ## Layout
 

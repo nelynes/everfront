@@ -357,7 +357,7 @@ async function write() {
     const packs = systems.flatMap((s) => s.packs.map((p) => ({ s, p })));
     let i = 0;
     for (const { s, p } of packs) {
-      step(`Making ${p.file} (${s.name}, ${p.theme} theme)`, i / packs.length);
+      step(`Making ${p.file} (${s.name}, ${p.theme})`, i / packs.length);
       const entries = [];
       for (const g of state.games.filter((x) => x.system === s)) {
         const { label } = await resolve(g, p);

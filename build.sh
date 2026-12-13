@@ -8,8 +8,23 @@ cd "$(dirname "$0")"
 LOGO_FROM=${LOGO_FROM:-../gba-pro-pub/edio/edio_mb.gba}
 mkdir -p build
 export SLOT_ASSETS=${SLOT_ASSETS:-../nelynes/slotPlus/assets}
+# The Slot theme uses slotPlus's wallpaper from before the Ultra one
+# (slotPlus commit 662330a0). It is taken from slotPlus's git history, so
+# a newer slotPlus builds the same theme; SLOT_WALLPAPER overrides it.
+SLOT_WALLPAPER_REV=662330a0
+rm -rf build/slot-art && mkdir -p build/slot-art
+for f in "$SLOT_ASSETS"/*; do ln -s "$(cd "$(dirname "$f")" && pwd)/$(basename "$f")" build/slot-art/; done
+rm -f build/slot-art/background_default.png
+if [ -n "$SLOT_WALLPAPER" ]; then
+    cp "$SLOT_WALLPAPER" build/slot-art/background_default.png
+elif git -C "$SLOT_ASSETS" cat-file -e "$SLOT_WALLPAPER_REV:assets/background_default.png" 2>/dev/null; then
+    git -C "$SLOT_ASSETS" show "$SLOT_WALLPAPER_REV:assets/background_default.png" > build/slot-art/background_default.png
+else
+    echo "build.sh: slotPlus commit $SLOT_WALLPAPER_REV not found (shallow clone?); using its current wallpaper" >&2
+    cp "$SLOT_ASSETS/background_default.png" build/slot-art/background_default.png
+fi
 # themes: the art goes in theme files on the SD card, not in the program
-python3 tools/make_theme.py themes/slot/theme.json "$SLOT_ASSETS" build/slot.thm build/slot_preview.png
+python3 tools/make_theme.py themes/slot/theme.json build/slot-art build/slot.thm build/slot_preview.png
 python3 themes/carts/make_carts.py themes/carts/art
 python3 themes/carts/make_black.py
 python3 themes/shelf/make_art.py themes/shelf/art

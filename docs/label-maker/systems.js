@@ -1,5 +1,5 @@
 // EverFront's shelves: where their games live on the card, how libretro and the art sets know
-// them, and the label packs each theme reads. Folder names and pack sizes are EverFront 0.7's
+// them, and the label packs each theme reads. Folder names and pack sizes are EverFront 0.8's
 // (src/main.c `systems`, themes/*/theme.json).
 
 export const SYSTEMS = [
@@ -10,7 +10,7 @@ export const SYSTEMS = [
     exts: { gba: 'Nintendo - Game Boy Advance' },
     packs: [
       { theme: 'Slot', file: 'labels.bin', w: 88, h: 45 },
-      { theme: 'Shelf', file: 'labels-80x41.bin', w: 80, h: 41 },
+      { theme: 'Shelf and Pixel', file: 'labels-80x41.bin', w: 80, h: 41 },
     ],
   },
   {
@@ -20,7 +20,7 @@ export const SYSTEMS = [
     exts: { gb: 'Nintendo - Game Boy' },
     packs: [
       { theme: 'Slot', file: 'labels-gb.bin', w: 62, h: 55 },
-      { theme: 'Shelf', file: 'labels-gb-s.bin', w: 53, h: 46 },
+      { theme: 'Shelf and Pixel', file: 'labels-gb-s.bin', w: 53, h: 46 },
     ],
   },
   {
@@ -31,7 +31,7 @@ export const SYSTEMS = [
     exts: { gbc: 'Nintendo - Game Boy Color', gb: 'Nintendo - Game Boy' },
     packs: [
       { theme: 'Slot', file: 'labels-gbc.bin', w: 62, h: 56 },
-      { theme: 'Shelf', file: 'labels-gbc-s.bin', w: 53, h: 47 },
+      { theme: 'Shelf and Pixel', file: 'labels-gbc-s.bin', w: 53, h: 47 },
     ],
   },
   {
@@ -42,7 +42,7 @@ export const SYSTEMS = [
     headerless: 16, // iNES header: libretro also lists each game without it
     packs: [
       { theme: 'Slot', file: 'labels-nes.bin', w: 43, h: 65 },
-      { theme: 'Shelf', file: 'labels-nes-s.bin', w: 35, h: 55 },
+      { theme: 'Shelf and Pixel', file: 'labels-nes-s.bin', w: 35, h: 55 },
     ],
   },
   {
@@ -52,7 +52,7 @@ export const SYSTEMS = [
     exts: { sms: 'Sega - Master System - Mark III' },
     packs: [
       { theme: 'Slot', file: 'labels-sms.bin', w: 106, h: 15 },
-      { theme: 'Shelf', file: 'labels-sms-s.bin', w: 88, h: 13 },
+      { theme: 'Shelf and Pixel', file: 'labels-sms-s.bin', w: 88, h: 13 },
     ],
   },
   {
@@ -62,7 +62,7 @@ export const SYSTEMS = [
     exts: { gg: 'Sega - Game Gear' },
     packs: [
       { theme: 'Slot', file: 'labels-gg.bin', w: 79, h: 53 },
-      { theme: 'Shelf', file: 'labels-gg-s.bin', w: 66, h: 46 },
+      { theme: 'Shelf and Pixel', file: 'labels-gg-s.bin', w: 66, h: 46 },
     ],
   },
 ];

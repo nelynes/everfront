@@ -66,13 +66,16 @@ That's all it takes. The **[user guide](GUIDE.md)** covers everything else: the 
 > [!TIP]
 > **Have an EverDrive GBA X5 Mini?** There's an early test build for it in each release. See [the guide](GUIDE.md#everdrive-gba-x5-mini).
 
+## AI Disclosure
+
+Claude was used to help me understand the Everdrive firmware and inner workings. A lot of the work from both Slot and slotPlus were ported in, both of which use AI. Fully understand anyone who finds this a dealbreaker. I built this for myself, figured I'd share it.  
+
 ## Thanks
 
 EverFront stands on other people's work:
 
 - **[Slot](https://github.com/BrandonKowalski/slot)** by Brandon Kowalski, with art by [Markus](https://github.com/MarkusMaribu). The Slot theme is built from their art, with their blessing.
 - **[Pixel](https://github.com/RetroPie/es-theme-pixel)** by Rookervik, the EmulationStation theme that inspired the Pixel theme (its art is drawn fresh for EverFront).
-- **krikzz**, maker of the EverDrive, for publishing the cart's drivers and giving the project his blessing. EverFront is not made or supported by him.
-- **Nelynes** for EverFront and the NES, Master System and Game Gear cart art.
+- **krikzz**, maker of the EverDrive, for publishing the cart's drivers. EverFront is not made or supported by him.
 
 EverFront is free and open source under the [GPL-3.0](LICENSE). Full credits are in [NOTICE.txt](NOTICE.txt). Curious how it works, or want to build it yourself? See [Building from source](docs/building.md).

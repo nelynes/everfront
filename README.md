@@ -45,14 +45,14 @@ Add an emulator and EverFront gives each system its own shelf, with its own cart
 
 ## What you get
 
-- 🎮 **Your games as carts.** Real cart shapes for every system, with real labels on them.
-- 🏷️ **Labels in a couple of clicks.** The [Label Maker](https://nelynes.github.io/everfront/label-maker/) finds a label for every game on your card, right in your browser.
-- 🎨 **Three themes.** Slot, Shelf and Pixel, switchable in seconds.
-- 📚 **Six systems.** Game Boy Advance, Game Boy, Game Boy Color, NES, Master System and Game Gear.
-- ⭐ **Favourites and recently played.** Mark the games you love and jump back into what you played last.
-- 💾 **Nothing lost.** Saves, the real-time clock, Boktai's solar sensor, tilt games and the EverDrive's in-game menu all work as they do from the EverDrive's own menu. Your saves are shared between the two.
-- ⚡ **Straight to your shelf.** Set it up once and your EverDrive powers on directly into EverFront.
-- 🗂️ **Big libraries welcome.** Up to 3000 GBA games.
+- **Your games as carts.** Real cart shapes for every system, with real labels on them.
+- **Labels in a couple of clicks.** The [Label Maker](https://nelynes.github.io/everfront/label-maker/) finds a label for every game on your card, right in your browser.
+- **Three themes.** Slot, Shelf and Pixel, switchable in seconds.
+- **Six systems.** Game Boy Advance, Game Boy, Game Boy Color, NES, Master System and Game Gear.
+- **Favourites and recently played.** Mark the games you love and jump back into what you played last.
+- **Nothing lost.** Saves, the real-time clock, Boktai's solar sensor, tilt games and the EverDrive's in-game menu all work as they do from the EverDrive's own menu. Your saves are shared between the two.
+- **Straight to your shelf.** Set it up once and your EverDrive powers on directly into EverFront.
+- **Big libraries welcome.** Up to 3000 GBA games tested.
 
 ## Get started
 
